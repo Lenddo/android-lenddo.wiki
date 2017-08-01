@@ -6,8 +6,6 @@ Table of Contents
   * [Pre-requisites](#pre-requisites)
   * [Installing the Verifi.Me SDK](#installing-the-verifime-sdk)
   * [Running the Demo Applications](#running-the-demo-applications)
-  * [Lenddo Data Collection](#lenddo-data-collection)
-  * [Lenddo Onboarding](#lenddo-onboarding)
   * [Document capture using Verifi.Me](#document-capture-using-verifi_me)
 
 ## Introduction
@@ -100,6 +98,19 @@ private void configureVerifiMe() {
         .addPhotoDocument(Identification.PASSPORT, "Passport") // Capture a paper document
         .addSignature("Signature"); // Capture a signature
 
+    // Add a Document Summary Page
+    documentConfig.addSummaryPage("Sample Corp."); // Add a summary page with the given title
+
+    // Attaching user information, optional
+    FormData formData = new FormData();
+    formData.setFirstName("FIRSTNAME");
+    formData.setLastName("LASTNAME");
+    formData.setEmployerName("EMPLOYER NAME");
+    formData.setEmail("EMAIL ADDRESS");
+    formData.setDateOfBirth("DD-MM-YYYY"); // Please follow this date format
+
+    // Add Applicant information for reference
+    documentConfig.addForm(formData);
 }
 ```
 
