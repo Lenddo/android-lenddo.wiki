@@ -38,6 +38,7 @@ There may be also other partner specific values that you are required to set.
  + **verifime_demo** - demo application for Verifi.Me SDK
        
        File > New > Import Module
+![](https://github.com/Lenddo/android-lenddo/blob/master/wiki/file_new_import-module.png)
        
 3. Sync Gradle
 
