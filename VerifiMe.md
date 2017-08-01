@@ -42,13 +42,14 @@ By incorporating the Verifi.Me SDK library into your app, you will need to grant
 
 1. Import the Verifi.Me Demo application (verifime_demo module)
 2. Run the verifime_demo module
+![](https://github.com/Lenddo/android-lenddo/blob/master/wiki/run_demo_app.png)
 
 ## Configuring the Verifi.Me SDK library
 
 Setting up the library
 1. Add the imports (this can be done automatically in the Android Studio IDE)
 2. Calling Activity should implement OnDocumentUploadCompleteListener
-3. Declare and initialize a VerifiMeManager member variable
+3. Declare and initialise a VerifiMeManager member variable
 4. Initialise the document config object and configure an upload page and a summary page
 5. Add the applicants form data
 6. Create a callback handler using onActivityResult()
