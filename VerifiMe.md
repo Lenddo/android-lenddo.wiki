@@ -5,8 +5,9 @@ Table of Contents
   * [Introduction](#introduction)
   * [Pre-requisites](#pre-requisites)
   * [Installing the Verifi.Me SDK](#installing-the-verifime-sdk)
-  * [Running the Demo Applications](#running-the-demo-applications)
+  * [Running the Verifi.Me Application](#running-the-demo-applications)
   * [Document capture using Verifi.Me](#document-capture-using-verifi_me)
+  * [Configuring the Verifi.Me SDK library](#configuring-the-verifime-sdk-library)
 
 ## Introduction
 The Verifi.Me SDK library (verifimelib module) allows you to capture documents using the Android device's camera. This library can be configured to list a set of required documents to be submitted. It allows document photo capture, Selfie image capture, and signature capture. The images are then uploaded to Lenddo's servers and can be viewed in the Lenddo Dashboard.
