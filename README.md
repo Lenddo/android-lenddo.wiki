@@ -10,6 +10,7 @@ Table of Contents
   * [Running the Demo Applications](#running-the-demo-applications)
   * [Lenddo Data Collection](#lenddo-data-collection)
   * [Lenddo Onboarding](#lenddo-onboarding)
+  * [Document capture using Verifi.Me](#document-capture-using-verifi_me)
 
 ## Introduction
 The Lenddo SDK (lenddosdk module) allows you to collect information in order for Lenddo to verify the user's information and enhance its scoring capabilities. The Lenddo SDK connects to user's social networks and also collects information and mobile data in the background and can be activated as soon as the user has downloaded the app, granted permissions and logged into the app.
@@ -40,7 +41,24 @@ There may be also other partner specific values that you are required to set.
        File > New > Import Module
 ![](https://github.com/Lenddo/android-lenddo/blob/master/wiki/file_new_import-module.png)
        
+ Import the modules to use:
+![](https://github.com/Lenddo/android-lenddo/blob/master/wiki/import_selected_modules.png)
+
 3. Sync Gradle
 
 
 ## Running the Demo Applications
+
+To see how to use the demo applications, click this link.
+
+## Lenddo Data Collection
+
+For mobile data collection guide, click this link.
+
+## Lenddo Onboarding
+
+For Lenddo Onboarding guide, click this link.
+
+## Document capture using Verifi Me
+
+To use Verifi.Me library to capture documents, click this link.
