@@ -136,7 +136,7 @@ private DocumentConfig configureVerifiMe() {
     formData.setLastName("LASTNAME");
     formData.setEmployerName("EMPLOYER NAME");
     formData.setEmail("EMAIL ADDRESS");
-    formData.setDateOfBirth("DD-MM-YYYY"); // Please follow this date format
+    formData.setDateOfBirth("DD/MM/YYYY"); // Please follow this date format
 
     // Add Applicant information for reference
     documentConfig.addForm(formData);
