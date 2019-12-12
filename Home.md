@@ -1,90 +1,13 @@
-# Android Lenddo SDK
+# Android LenddoEFL SDK
+The LenddoEFL Android SDK allows mobile developers an easier way to integrate with our system and start capturing data immediately to be processed by our services. Depending on the need of your product, several solutions will apply and it is therefore better to speak with our specialists in what your product requires so that the right solution will be provided.
 
-
-Table of Contents
-=================
-
-  * [Introduction](#introduction)
-  * [Pre-requisites](#pre-requisites)
-  * [Installing the Lenddo SDK](#installing-the-lenddo-sdk)
-  * [Running the Demo Applications](#running-the-demo-applications)
-  * [Lenddo Data Collection](#lenddo-data-collection)
-  * [Lenddo Onboarding](#lenddo-onboarding)
-  * [Document capture using Verifi.Me](#document-capture-using-verifi_me)
-
-## Introduction
-The Lenddo SDK (lenddosdk module) allows you to collect information in order for Lenddo to verify the user's information and enhance its scoring capabilities. The Lenddo SDK connects to user's social networks and also collects information and mobile data in the background and can be activated as soon as the user has downloaded the app, granted permissions and logged into the app.
-
-## Pre-requisites
-Make sure you have the latest version of Android Studio properly setup and installed, please refer to the Google Developer site for the instructions [Android Studio Download and Installation Instructions](https://developer.android.com/studio/index.html).
-
-Before incorporating the Data SDK into your app, you should be provided with the following information:
-
- * Partner Script ID
- * Lenddo Score Service API Secret
-
-Please ask for the information above from your Lenddo representative. If you have a dashboard account, these values can also be found there.
-
-There may be also other partner specific values that you are required to set.
-
-## Installing the Lenddo SDK
-
-1. Extract the contents of source.zip
-2. Import Modules
-
- + **lenddosdk** - Lenddo SDK
- + **verifimelib** - Verifi.Me SDK library (optional)
- + **mobiledata_demo** - demo application that showcases the data collection and submission (optional)
- + **onboarding_demo** - demo application for the Lenddo onboarding process (optional)
- + **verifime_demo** - demo application for Verifi.Me SDK (optional)
-       
-       File > New > Import Module
-![](https://github.com/Lenddo/android-lenddo/blob/master/wiki/file_new_import-module.png)
-       
- Import the modules to use:
-![](https://github.com/Lenddo/android-lenddo/blob/master/wiki/import_selected_modules.png)
-
-3. Sync Gradle
-
-#### Adding the Lenddo Credentials
-
-In your applications AndroidManifest.xml file, inside the application key, add the following metadata:
-
-```gradle
-<!-- partner script id is mandatory -->
-<meta-data android:name="partnerScriptId" android:value="@string/partner_script_id" />
-<!-- api secret can be optional -->
-<meta-data android:name="partnerApiSecret" android:value="@string/api_secret" />
-```
-
-In your strings.xml put your partner script id and api secret resource string.
-
-```xml
-<string name="partner_script_id">ASK_YOUR_LENDDO_REPRESENTATIVE_FOR_THIS_VALUE</string>
-<string name="api_secret">ASK_YOUR_LENDDO_REPRESENTATIVE_FOR_THIS_VALUE</string>
-```
-
-#### Adding verifimelib Dependency
-
-In your applications build.gradle file, under dependencies, add the following line
-
-```gradle
-compile project(':verifimelib')
-```
-
-
-## Running the Demo Applications
-
-To see how to use the demo applications, click this link.
-
-## Lenddo Data Collection
-
-For mobile data collection guide, click this link.
-
-## Lenddo Onboarding
-
-For Lenddo Onboarding guide, click this link.
-
-## Document capture using Verifi Me
-
-To use Verifi.Me library to capture documents, click this [link](verifime.md).
+* [Onboarding SDK](https://github.com/Lenddo/android-lenddo/blob/master/wiki/onboardingsdk.md) - The onboarding SDK feature allows your mobile app to start a LenddoEFL onboarding workflow customized for specific partnerscripts. This will include Social, Psychometric, EKYC, OTP onboarding steps to be used in your app.
+* [Onboarding SDK Autocomplete](https://github.com/Lenddo/android-lenddo/blob/master/wiki/autocomplete.md) - This allows some autocomplete functionality for certain forms items.
+* [Regional settings](https://github.com/Lenddo/android-lenddo/blob/master/wiki/apiregion.md) - Setting default regions for the SDK 
+* [Data SDK Guide](https://github.com/Lenddo/android-lenddo/blob/master/wiki/datasdk.md) - This is necessary for apps that will use the Mobile Data collection feature.
+* [Data SDK Permission Screen Custome Guide](https://github.com/Lenddo/android-lenddo/blob/master/wiki/customized_permission_layout.md) - This allows us to modify the default permission screen shown when Data SDK starts.
+* [Native Facebook Integration](https://github.com/Lenddo/android-lenddo/blob/master/wiki/nativefacebookintegration.md) - only used when your app needs to integrate with device installed Facebook.
+* [Lenddo App Demo](https://github.com/Lenddo/android-lenddo/blob/master/wiki/demo.md) - LenddoEFL App Demo Guide
+* [VerifiMe](https://github.com/Lenddo/android-lenddo/blob/master/wiki/verifime.md) - This feature runs a hybrid of onboarding steps catered for eKYC including Document Capture used for the LenddoEFL VerifiMe app
+* [Old LenddoEFL Migration Guide](https://github.com/Lenddo/android-lenddo/blob/master/wiki/migration.md) - Only applies to old lenddo SDK users who uses the split version of Lenddo Onboarding and Lenddo Data SDKs.
+* [Old Google Sign-in Migration](https://github.com/Lenddo/android-lenddo/blob/master/wiki/migrating-google-sign-in-v1-to-v2.md) - applies to apps using Googlee SignIn v1
